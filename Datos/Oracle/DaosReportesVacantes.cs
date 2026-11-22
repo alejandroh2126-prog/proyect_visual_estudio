@@ -316,6 +316,12 @@ namespace Datos.Oracle
                 c => { Entero(c, "emp", emprendimientoId); Fecha(c, "desde", desde); Fecha(c, "hasta", hasta); });
         }
 
+        /// <summary>Todo lo vendido desde que existe el emprendimiento (pkg_sg_reportes.total_ventas).</summary>
+        public decimal TotalVentas(int emprendimientoId)
+        {
+            return Funcion("pkg_sg_reportes.total_ventas", emprendimientoId);
+        }
+
         public decimal ValorInventario(int emprendimientoId)
         {
             return Funcion("pkg_sg_reportes.valor_inventario", emprendimientoId);

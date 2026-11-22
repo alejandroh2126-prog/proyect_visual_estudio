@@ -166,6 +166,7 @@ namespace Datos
 
         ResumenFinanciero Finanzas(int emprendimientoId);
         decimal VentasEntre(int emprendimientoId, DateTime desde, DateTime hasta);
+        decimal TotalVentas(int emprendimientoId);
         decimal ValorInventario(int emprendimientoId);
         List<ValorEtiquetado> TopProductos(int emprendimientoId, int limite);
         List<ValorEtiquetado> VentasPorMes(int emprendimientoId, int meses);

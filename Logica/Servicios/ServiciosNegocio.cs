@@ -269,7 +269,7 @@ namespace Logica.Servicios
                 Hoy = _reportes.VentasEntre(emprendimientoId, hoy, hoy),
                 UltimosSieteDias = _reportes.VentasEntre(emprendimientoId, hoy.AddDays(-6), hoy),
                 EsteMes = _reportes.VentasEntre(emprendimientoId, new DateTime(hoy.Year, hoy.Month, 1), hoy),
-                TotalHistorico = _reportes.VentasEntre(emprendimientoId, new DateTime(1900, 1, 1), new DateTime(9999, 12, 31)),
+                TotalHistorico = _reportes.TotalVentas(emprendimientoId),
                 CantidadVentas = _ventas.ListarPorEmprendimiento(emprendimientoId).Count
             };
         }
